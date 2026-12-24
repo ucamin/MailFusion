@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+sentence-transformers
+torch
+matplotlib
+pyarrow
+scipy
