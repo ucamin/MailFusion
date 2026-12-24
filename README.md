@@ -66,4 +66,8 @@ S. M. Aminur Rahman, University of Canberra. ORCID: 0009-0001-5229-2645.
 
 ## License
 
-Add your chosen license (for example, MIT) as a `LICENSE` file before publishing.
+MailFusion is released under the MIT License.
+
+Copyright (c) 2026 S. M. Aminur Rahman.
+
+See the [LICENSE](LICENSE) file for the full license terms.
