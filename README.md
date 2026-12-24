@@ -62,7 +62,7 @@ Both are publicly available.
 ## Citation
 
 S. M. Aminur Rahman, University of Canberra. ORCID: 0009-0001-5229-2645.
-(Add the paper citation once published.)
+
 
 ## License
 
