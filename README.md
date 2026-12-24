@@ -1,4 +1,4 @@
-# MailFusion
+# MailFusion (MailFusion: A CPU-Viable Semantic–Behavioural Detector for LLM-Generated Business Email Compromise)
 
 A lightweight, CPU-viable detector for LLM-generated BEC and phishing email. MailFusion fuses a **semantic channel** (a frozen MiniLM sentence encoder) with a **behavioural-deviation channel** (24 leakage-safe features in 5 families) and classifies with a logistic-regression head.
 
